@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <None Include="../../prompts/business-central-e2e.md" Link="prompts/business-central-e2e.md" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="..\Noah.Sdk\Noah.Sdk.csproj" />
+    <ProjectReference Include="..\Noah.Core\Noah.Core.csproj" />
+    <ProjectReference Include="..\Noah.LLM\Noah.LLM.csproj" />
+    <ProjectReference Include="..\Noah.Scripting\Noah.Scripting.csproj" />
+    <ProjectReference Include="..\Noah.Extensions.Builtin\Noah.Extensions.Builtin.csproj" />
+    <ProjectReference Include="..\Noah.Extensions.BusinessCentral\Noah.Extensions.BusinessCentral.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Spectre.Console" Version="0.57.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="skills\**\SKILL.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>noah</AssemblyName>
+    <RootNamespace>Noah.Cli</RootNamespace>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+</Project>

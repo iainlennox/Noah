@@ -1,0 +1,32 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+artifacts/
+
+# Visual Studio / IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Local Noah and legacy IRL state and secrets
+.noah/config.json
+.noah/session.json
+.noah/evidence/
+.noah/activity.log
+.noah/debug.jsonl
+.noah/tasks.json
+.noah/sessions/
+.irl/config.json
+.irl/session.json
+.irl/evidence/
+.irl/activity.log
+.irl/sessions/
+
+# Environment / secrets
+*.local.json
+.env
+.env.*
+!*.example

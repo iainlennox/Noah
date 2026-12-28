@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Noah.Cli/Noah.Cli.csproj" />
+    <Project Path="src/Noah.Core/Noah.Core.csproj" />
+    <Project Path="src/Noah.Extensions.Builtin/Noah.Extensions.Builtin.csproj" />
+    <Project Path="src/Noah.Extensions.BusinessCentral/Noah.Extensions.BusinessCentral.csproj" />
+    <Project Path="src/Noah.LLM/Noah.LLM.csproj" />
+    <Project Path="src/Noah.Scripting/Noah.Scripting.csproj" />
+    <Project Path="src/Noah.Sdk/Noah.Sdk.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Noah.Core.Tests/Noah.Core.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,65 @@
+{
+  "provider": "openai-compatible",
+  "model": "gpt-4o",
+  "baseUrl": "https://api.openai.com",
+  "apiKeyEnv": "NOAH_API_KEY",
+  "temperature": 0.2,
+  "maxTokens": 4096,
+  "maxAutoOutputTokens": 32768,
+  "maxOutputRetries": 2,
+  "maxIterations": 80,
+  "timeoutSeconds": 120,
+  "contextWindow": 128000,
+  "contextLimit": 128000,
+  "systemPrompt": "You are a helpful assistant working in this developer's terminal.",
+  "headers": {
+    "x-opencode-session": "my-stable-session-id"
+  },
+  "logFile": ".noah/activity.log",
+  "consultModel": "duck",
+  "models": {
+    "duck": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "apiKeyEnv": "GEMINI_API_KEY"
+    },
+    "fast": {
+      "model": "gpt-4o-mini"
+    }
+  },
+  "businessCentral": {
+    "authoring": {
+      "companyName": "Contoso Ltd.",
+      "developerName": "Ada Lovelace",
+      "developerEmail": "ada@contoso.example",
+      "codeunitHeader": "project",
+      "requireCopyright": false,
+      "requireXmlDocumentation": true
+    },
+    "git": {
+      "baseBranch": null,
+      "remoteName": "origin",
+      "pullBeforeWork": true,
+      "allowOffline": false
+    },
+    "tasks": {
+      "freshContext": true,
+      "commit": true
+    },
+    "environments": [
+      {
+        "name": "Contoso Sandbox",
+        "publisher": "Contoso",
+        "application": "26.0.0.0",
+        "platform": "26.0.0.0",
+        "runtime": "15.0",
+        "idFrom": 70000000,
+        "idTo": 70000999,
+        "environmentType": "Sandbox",
+        "environmentName": "Contoso-Sandbox",
+        "tenant": "00000000-0000-0000-0000-000000000000",
+        "company": "Contoso Ltd."
+      }
+    ]
+  }
+}

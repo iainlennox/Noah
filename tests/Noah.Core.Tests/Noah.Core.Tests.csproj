@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Noah.Sdk\Noah.Sdk.csproj" />
+    <ProjectReference Include="..\..\src\Noah.Core\Noah.Core.csproj" />
+    <ProjectReference Include="..\..\src\Noah.LLM\Noah.LLM.csproj" />
+    <ProjectReference Include="..\..\src\Noah.Cli\Noah.Cli.csproj" />
+    <ProjectReference Include="..\..\src\Noah.Extensions.Builtin\Noah.Extensions.Builtin.csproj" />
+    <ProjectReference Include="..\..\src\Noah.Extensions.BusinessCentral\Noah.Extensions.BusinessCentral.csproj" />
+  </ItemGroup>
+
+</Project>

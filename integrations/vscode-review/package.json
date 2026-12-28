@@ -1,0 +1,103 @@
+{
+  "name": "noah-vscode-review",
+  "displayName": "Noah Review",
+  "description": "Watch and review Noah changes, render Mermaid documentation, and surface Business Central AL test results in VS Code.",
+  "version": "0.7.0",
+  "publisher": "noah-harness",
+  "engines": {
+    "vscode": "^1.137.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "activationEvents": [
+    "*"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Noah",
+      "properties": {
+        "noahReview.followEdits": {
+          "type": "boolean",
+          "default": true,
+          "description": "Open each file as Noah writes it and show the text as it arrives."
+        }
+      }
+    },
+    "commands": [
+      {
+        "command": "noahReview.accept",
+        "title": "Accept Noah Change",
+        "icon": "$(check)"
+      },
+      {
+        "command": "noahReview.reject",
+        "title": "Reject Noah Change",
+        "icon": "$(close)"
+      },
+      {
+        "command": "noahReview.previewMermaid",
+        "title": "Preview Noah Mermaid Diagram",
+        "icon": "$(preview)"
+      },
+      {
+        "command": "noahReview.notifyChanges",
+        "title": "Noah: Notify Workspace Changes",
+        "icon": "$(sync)"
+      },
+      {
+        "command": "irlReview.accept",
+        "title": "Accept Noah Change (Legacy)",
+        "icon": "$(check)"
+      },
+      {
+        "command": "irlReview.reject",
+        "title": "Reject Noah Change (Legacy)",
+        "icon": "$(close)"
+      },
+      {
+        "command": "irlReview.previewMermaid",
+        "title": "Preview Noah Mermaid Diagram (Legacy)",
+        "icon": "$(preview)"
+      },
+      {
+        "command": "irlReview.notifyChanges",
+        "title": "Noah: Notify Workspace Changes (Legacy)",
+        "icon": "$(sync)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "noahReview.accept",
+          "when": "resourceScheme == file && resourceFilename =~ /^(before|after)-/",
+          "group": "navigation@1"
+        },
+        {
+          "command": "noahReview.reject",
+          "when": "resourceScheme == file && resourceFilename =~ /^(before|after)-/",
+          "group": "navigation@2"
+        },
+        {
+          "command": "noahReview.previewMermaid",
+          "when": "resourceScheme == file && resourceExtname == .md",
+          "group": "navigation@3"
+        },
+        {
+          "command": "noahReview.notifyChanges",
+          "when": "resourceScheme == file && resourceFilename !~ /^(before|after)-/",
+          "group": "navigation@4"
+        }
+      ]
+    }
+  }
+}
